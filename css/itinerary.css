@@ -1,0 +1,1054 @@
+/* =============================================
+   ITINERARY MODULE STYLES v1.1 (FIXED)
+   ============================================= */
+
+/* ─── PAGE VISIBILITY FIX ─── */
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+    padding: 16px;
+}
+
+/* ─── SIDEBAR SECTION LABEL ─── */
+.nav-section-label {
+    padding: 10px 16px 4px;
+    font-size: 10px;
+    color: var(--text-muted, #94a3b8);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+/* ─── PAGE HEADER ─── */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.page-header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.page-header-left h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-primary, #1e293b);
+}
+
+.page-header-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.page-subtitle {
+    margin: 4px 0 0 0;
+    font-size: 12px;
+    color: var(--text-muted, #64748b);
+}
+
+/* ─── CARD ─── */
+.card {
+    background: var(--card-bg, #ffffff);
+    border-radius: 12px;
+    padding: 16px;
+    border: 1px solid var(--border-color, #e2e8f0);
+    box-shadow: var(--shadow-sm, 0 1px 3px rgba(0,0,0,0.05));
+    margin-bottom: 16px;
+}
+
+/* ─── SEARCH BOX ─── */
+.search-box {
+    position: relative;
+    flex: 1;
+    min-width: 200px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 8px 12px 8px 36px;
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 8px;
+    background: var(--input-bg, #ffffff);
+    color: var(--text-primary, #1e293b);
+    font-size: 13px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: var(--primary, #1a5632);
+}
+
+.search-box > .material-icons-round {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: var(--text-muted, #94a3b8);
+    pointer-events: none;
+}
+
+/* ─── BUTTONS ─── */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.2s;
+    font-family: inherit;
+    text-decoration: none;
+}
+
+.btn .material-icons-round {
+    font-size: 18px;
+}
+
+.btn-primary {
+    background: var(--primary, #1a5632);
+    color: white;
+}
+.btn-primary:hover {
+    background: #144025;
+    transform: translateY(-1px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--primary, #1a5632);
+    border: 1px solid var(--primary, #1a5632);
+}
+.btn-outline:hover {
+    background: var(--primary, #1a5632);
+    color: white;
+}
+
+.btn-ghost {
+    background: transparent;
+    color: var(--text-primary, #1e293b);
+    border: 1px solid var(--border-color, #e2e8f0);
+}
+.btn-ghost:hover {
+    background: var(--bg-secondary, #f1f5f9);
+}
+
+.btn-sm {
+    padding: 5px 10px;
+    font-size: 12px;
+}
+.btn-sm .material-icons-round {
+    font-size: 15px;
+}
+
+/* ─── FORM CONTROLS ─── */
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary, #475569);
+    margin-bottom: 6px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 8px;
+    background: var(--input-bg, #ffffff);
+    color: var(--text-primary, #1e293b);
+    font-size: 13px;
+    font-family: inherit;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--primary, #1a5632);
+    box-shadow: 0 0 0 3px rgba(26, 86, 50, 0.08);
+}
+
+textarea.form-control {
+    resize: vertical;
+    min-height: 60px;
+    line-height: 1.5;
+}
+
+/* ═══════════════════════════════════════════
+   ITINERARY MODULE SPECIFIC
+   ═══════════════════════════════════════════ */
+
+/* ─── STATS GRID ─── */
+.itin-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.itin-stat-card {
+    background: var(--card-bg, #ffffff);
+    border-radius: 12px;
+    padding: 14px 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: var(--shadow-sm, 0 1px 3px rgba(0,0,0,0.05));
+    border: 1px solid var(--border-color, #e2e8f0);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.itin-stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.itin-stat-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.itin-stat-icon .material-icons-round {
+    font-size: 22px;
+}
+
+.itin-stat-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.itin-stat-value {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-primary, #1e293b);
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.itin-stat-label {
+    font-size: 11px;
+    color: var(--text-muted, #64748b);
+    font-weight: 500;
+}
+
+/* ─── FILTER ROW ─── */
+.filter-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.filter-select {
+    padding: 8px 12px;
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 8px;
+    background: var(--input-bg, #ffffff);
+    color: var(--text-primary, #1e293b);
+    font-size: 13px;
+    cursor: pointer;
+    outline: none;
+    font-family: inherit;
+    transition: border-color 0.2s;
+}
+
+.filter-select:focus {
+    border-color: var(--primary, #1a5632);
+}
+
+/* ─── ITINERARY LIST ─── */
+.itin-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.itin-card {
+    background: var(--card-bg, #ffffff);
+    border-radius: 14px;
+    border: 1px solid var(--border-color, #e2e8f0);
+    box-shadow: var(--shadow-sm, 0 1px 3px rgba(0,0,0,0.05));
+    overflow: hidden;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.itin-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transform: translateY(-2px);
+}
+
+.itin-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 14px 16px 10px;
+    border-bottom: 1px solid var(--border-color, #e2e8f0);
+    gap: 12px;
+}
+
+.itin-card-left {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+    flex: 1;
+}
+
+.itin-number {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary, #1a5632);
+    letter-spacing: 0.5px;
+}
+
+.itin-destination {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text-primary, #1e293b);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.itin-card-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.itin-status-badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.itin-amount {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--primary, #1a5632);
+}
+
+.itin-card-body {
+    padding: 10px 16px 12px;
+}
+
+.itin-meta-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.itin-meta-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    color: var(--text-secondary, #475569);
+    font-weight: 500;
+}
+
+.itin-meta-item .material-icons-round {
+    font-size: 14px;
+    color: var(--primary, #1a5632);
+}
+
+.itin-validity {
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    color: var(--text-muted, #64748b);
+}
+
+.itin-validity .material-icons-round {
+    font-size: 14px;
+}
+
+.itin-validity.expired {
+    color: #dc2626;
+}
+
+.expired-tag {
+    background: #fee2e2;
+    color: #dc2626;
+    padding: 1px 7px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-left: 4px;
+}
+
+/* ─── CARD ACTIONS ─── */
+.itin-card-actions {
+    display: flex;
+    gap: 6px;
+    padding: 10px 16px;
+    background: var(--bg-secondary, #f8fafc);
+    border-top: 1px solid var(--border-color, #e2e8f0);
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.itin-action-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.itin-action-btn .material-icons-round {
+    font-size: 18px;
+}
+
+.itin-action-btn.view      { background: #e8f5e9; color: #1a5632; }
+.itin-action-btn.edit      { background: #e0f2fe; color: #0369a1; }
+.itin-action-btn.pdf       { background: #fce7f3; color: #be185d; }
+.itin-action-btn.whatsapp  { background: #dcfce7; color: #15803d; }
+.itin-action-btn.email     { background: #fef3c7; color: #b45309; }
+.itin-action-btn.convert   { background: #ede9fe; color: #7c3aed; }
+.itin-action-btn.duplicate { background: #e0f7fa; color: #0891b2; }
+.itin-action-btn.delete    { background: #fee2e2; color: #dc2626; }
+
+.itin-action-btn:hover {
+    filter: brightness(0.88);
+    transform: translateY(-2px);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+}
+
+/* ─── FORM LAYOUT ─── */
+.itin-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 16px;
+    align-items: start;
+}
+
+.itin-form-left {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    min-width: 0;
+}
+
+.itin-form-right {
+    display: flex;
+    flex-direction: column;
+}
+
+.itin-section {
+    margin-bottom: 16px;
+}
+
+.itin-section:last-child {
+    margin-bottom: 0;
+}
+
+.itin-section-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--primary, #1a5632);
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border-color, #e2e8f0);
+}
+
+.itin-section-title .material-icons-round {
+    font-size: 18px;
+}
+
+.form-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.form-grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+}
+
+/* ─── DAY ROWS ─── */
+.itin-day-row {
+    margin-bottom: 10px;
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+}
+
+.itin-day-row:hover {
+    box-shadow: 0 2px 8px rgba(26,86,50,0.1);
+}
+
+.itin-day-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 10px;
+    background: var(--bg-secondary, #f8fafc);
+    border-bottom: 1px solid var(--border-color, #e2e8f0);
+}
+
+.itin-day-badge {
+    background: var(--primary, #1a5632);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.itin-day-title {
+    flex: 1;
+    border: none !important;
+    background: transparent !important;
+    font-weight: 600 !important;
+    font-size: 13px !important;
+    padding: 4px 6px !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.itin-day-activities {
+    border: none !important;
+    border-radius: 0 !important;
+    resize: vertical;
+    font-size: 13px !important;
+    padding: 10px 12px !important;
+    box-shadow: none !important;
+    outline: none !important;
+    min-height: 70px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.btn-icon-sm {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all 0.2s;
+}
+
+.btn-icon-sm.delete-btn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.btn-icon-sm.delete-btn:hover {
+    background: #dc2626;
+    color: white;
+}
+
+.btn-icon-sm .material-icons-round {
+    font-size: 16px;
+}
+
+/* ─── COST ITEMS ─── */
+.itin-cost-header {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    padding: 0 0 6px 0;
+    margin-bottom: 4px;
+    border-bottom: 1px solid var(--border-color, #e2e8f0);
+}
+
+.itin-cost-row {
+    display: grid;
+    grid-template-columns: 1fr 100px 28px;
+    gap: 6px;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.itin-cost-label {
+    font-size: 12px !important;
+}
+
+.itin-cost-amount {
+    text-align: right !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+}
+
+/* ─── PRICING CARD ─── */
+.itin-pricing-card {
+    background: var(--card-bg, #ffffff);
+}
+
+.itin-pricing-divider {
+    height: 1px;
+    background: var(--border-color, #e2e8f0);
+    margin: 14px 0;
+}
+
+.itin-gst-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* Toggle Switch */
+.toggle-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-primary, #1e293b);
+    user-select: none;
+}
+
+.toggle-label input[type="checkbox"] {
+    display: none;
+}
+
+.toggle-switch {
+    position: relative;
+    width: 38px;
+    height: 21px;
+    background: #cbd5e1;
+    border-radius: 21px;
+    transition: background 0.25s;
+    flex-shrink: 0;
+}
+
+.toggle-label input[type="checkbox"]:checked ~ .toggle-switch {
+    background: var(--primary, #1a5632);
+}
+
+.toggle-switch::after {
+    content: '';
+    position: absolute;
+    width: 17px;
+    height: 17px;
+    background: white;
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+    transition: left 0.25s;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+}
+
+.toggle-label input[type="checkbox"]:checked ~ .toggle-switch::after {
+    left: 19px;
+}
+
+/* Totals Box */
+.itin-totals-box {
+    background: var(--bg-secondary, #f8fafc);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-top: 14px;
+    border: 1px solid var(--border-color, #e2e8f0);
+}
+
+.itin-total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: var(--text-secondary, #475569);
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.itin-total-row:last-child {
+    margin-bottom: 0;
+}
+
+.itin-total-row.grand-total {
+    font-size: 17px;
+    font-weight: 800;
+    color: var(--primary, #1a5632);
+    padding-top: 10px;
+    border-top: 2px solid var(--primary, #1a5632);
+    margin-top: 6px;
+}
+
+.itin-form-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+/* ─── DETAIL VIEW ─── */
+.itin-detail-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.itin-detail-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    padding: 4px 0;
+}
+
+.itin-detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.detail-label {
+    font-size: 11px;
+    color: var(--text-muted, #64748b);
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    font-weight: 600;
+}
+
+.detail-value {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary, #1e293b);
+}
+
+/* ─── Inc/Exc Grid ─── */
+.itin-inc-exc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.itin-list-ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.itin-list-ul li {
+    font-size: 13px;
+    padding: 4px 0;
+    border-bottom: 1px solid var(--border-color, #e2e8f0);
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    color: var(--text-primary, #1e293b);
+}
+
+.itin-list-ul li:last-child {
+    border-bottom: none;
+}
+
+.itin-list-ul.incl li::before {
+    content: '✓';
+    color: #16a34a;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.itin-list-ul.excl li::before {
+    content: '✗';
+    color: #dc2626;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+/* ─── DAYS VIEW ─── */
+.itin-days-view {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.itin-day-view-row {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border-color, #e2e8f0);
+}
+
+.itin-day-view-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.itin-day-view-badge {
+    background: var(--primary, #1a5632);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+    flex-shrink: 0;
+    min-width: 54px;
+    text-align: center;
+}
+
+.itin-day-view-content {
+    flex: 1;
+}
+
+.itin-day-view-title {
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--text-primary, #1e293b);
+    margin-bottom: 6px;
+}
+
+.itin-day-view-activities {
+    font-size: 13px;
+    color: var(--text-secondary, #475569);
+    line-height: 1.7;
+}
+
+/* ─── COST TABLE ─── */
+.itin-cost-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.itin-cost-table th {
+    padding: 10px 8px;
+    font-weight: 700;
+    color: var(--primary, #1a5632);
+    border-bottom: 2px solid var(--primary, #1a5632);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-align: left;
+}
+
+.itin-cost-table td {
+    padding: 10px 8px;
+    border-bottom: 1px solid var(--border-color, #e2e8f0);
+    color: var(--text-primary, #1e293b);
+}
+
+.itin-cost-table tbody tr:hover {
+    background: var(--bg-secondary, #f8fafc);
+}
+
+.itin-cost-table tfoot td {
+    font-weight: 600;
+    padding: 10px 8px;
+    border-top: 1px solid var(--border-color, #e2e8f0);
+}
+
+.grand-total-row td {
+    background: var(--primary, #1a5632) !important;
+    color: white !important;
+    font-size: 15px !important;
+    font-weight: 800 !important;
+    padding: 12px 8px !important;
+}
+
+/* ─── PAYMENT TERMS BADGE ─── */
+.itin-payment-terms-badge {
+    margin-top: 14px;
+    padding: 10px 14px;
+    background: #fffbeb;
+    border: 1px solid #f59e0b;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #92400e;
+    font-weight: 500;
+}
+
+/* ─── TERMS TEXT ─── */
+.itin-terms-text {
+    font-size: 13px;
+    color: var(--text-secondary, #475569);
+    line-height: 1.8;
+}
+
+/* ─── EMPTY STATE ─── */
+.empty-state {
+    text-align: center;
+    padding: 70px 20px;
+    color: var(--text-muted, #64748b);
+    background: var(--card-bg, #ffffff);
+    border-radius: 14px;
+    border: 2px dashed var(--border-color, #e2e8f0);
+}
+
+.empty-state .material-icons-round {
+    font-size: 72px;
+    color: var(--border-color, #cbd5e1);
+    margin-bottom: 16px;
+    display: block;
+}
+
+.empty-state h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-secondary, #475569);
+    margin: 0 0 8px 0;
+}
+
+.empty-state p {
+    font-size: 14px;
+    margin: 0 0 24px 0;
+}
+
+/* ─── DARK MODE ─── */
+body.dark .itin-payment-terms-badge {
+    background: #2d2008;
+    border-color: #b45309;
+    color: #fcd34d;
+}
+
+body.dark .toggle-switch {
+    background: #475569;
+}
+
+body.dark .itin-day-title,
+body.dark .itin-day-activities {
+    color: var(--text-primary);
+}
+
+body.dark .empty-state {
+    background: var(--card-bg);
+    border-color: var(--border-color);
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+    .itin-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .itin-pricing-card {
+        position: static !important;
+    }
+
+    .itin-stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .itin-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .itin-stats-grid .itin-stat-card:last-child {
+        grid-column: span 2;
+    }
+
+    .form-grid-2,
+    .itin-inc-exc-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid-3 {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .itin-meta-row {
+        gap: 10px;
+    }
+
+    .itin-card-actions {
+        gap: 5px;
+    }
+
+    .filter-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .itin-detail-row {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+    .itin-stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .form-grid-3 {
+        grid-template-columns: 1fr;
+    }
+
+    .itin-cost-row {
+        grid-template-columns: 1fr 85px 28px;
+    }
+
+    .itin-action-btn {
+        width: 32px;
+        height: 32px;
+    }
+
+    .itin-action-btn .material-icons-round {
+        font-size: 16px;
+    }
+
+    .itin-detail-row {
+        grid-template-columns: 1fr;
+    }
+}
